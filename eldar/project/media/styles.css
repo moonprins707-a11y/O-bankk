@@ -1,0 +1,540 @@
+*{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+ 
+.container{
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.container__market{
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.container__footer{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+.logo{
+    font-size: 25px;
+    width: 110px;
+}
+
+.logo img {
+    height: 50px;
+}
+.nav {
+    display: flex;
+    gap: 20px;
+}
+.nav-item {
+    position: relative;
+}
+.nav-item a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+.dropdown {
+    width: 150px;
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: black;
+    border: 1px solid black;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+}
+.nav-item:hover .dropdown {
+    display: block;
+}
+.dropdown a {
+    display: block;
+    padding: 5px 0;
+    color: white;
+}
+.dropdown a:hover {
+    background-color: gray;
+    border-radius: 20px;
+}
+.language-selector {
+    display: flex;
+    gap: 10px;
+}
+.language-selector a {
+    text-decoration: none;
+    color: white;
+}
+
+.oprime{
+    background: linear-gradient(90deg, #f0047f, #2c67ff, #00f6ff, #f0047f);
+    background-size: 400%;
+    border-radius: 12px;
+    color: var(--shades-7);
+    font-weight: 400;
+    padding: 6px 12px;
+    position: relative;
+    text-align: center;
+}
+
+
+
+
+
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+   
+}
+
+.modal-content {
+    margin: 10% auto ;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 700px;
+    height: 500px;
+    text-align: center;
+    border-radius: 16px;
+    background-image: url("/project/images/img/card/Снимок\ экрана\ \(25\).png");
+    background-size: cover; 
+    color: white;
+    font-size: 30px;
+}
+
+.close {
+    margin-top: -15px;
+    float: right;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+.time{
+    height: 700px;
+    background-color: black;
+    color: white;
+}
+
+.time__margin{
+    padding-top: 250px ;
+}
+
+.time p{
+    font-size: 50px;
+}
+
+h1{
+    font-size: 100px;
+    color: deeppink;
+}
+
+.QR p{
+    font-size: 20px;
+}
+
+.QR{
+    width: 564px;
+}
+
+
+
+
+
+
+
+main{
+    margin-top: 100px;
+}
+
+.flex{
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+main img {
+    width: 300px;
+    height: 300px;
+}
+
+.gray__credit{
+    background-color: #ebf0f2;
+    border-radius: 20px;
+    text-align: center;
+    transition: transform 0.5s ease-in-out;
+}
+
+.gray__credit:hover{
+    transform: scale(1.02);
+}
+
+.gray__deposit{
+    background-color: #ebf0f2;
+    border-radius: 20px;
+    text-align: center;
+    width: 409px;
+    height: 391px;
+    transition: transform 0.4s ease-in-out;
+}
+
+.gray__deposit:hover{
+    transform: scale(1.02);
+}
+
+.card__deposit , .market__foo{
+    gap: 20px;
+}
+
+.card__deposit h2{
+    font-size: 27px;
+}
+
+.card__credit h2{
+    font-size: 37px;
+}
+
+.card p{
+    font-size: 16px;
+}
+
+
+
+
+.credits {
+   margin-top: 150px;
+}
+
+.credits h1{
+    padding: 25px 0 25px 0;
+    font-size: 54px;
+    color: black;
+}
+
+.credits__flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    height: 350px;
+}
+
+.result, .credits__fields {
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+}
+.credits__fields {
+    color: gray;
+    border-radius: 10px 0 0 10px;
+    text-align: left;
+    padding: 20px;
+}
+
+.credits__fields span{
+    color: black;
+}
+
+.credits input[type="range"] {
+    width: 100%;
+    margin-bottom: 10px;
+    background-color: pink;
+}
+.value {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.credits__sum , .credits__month{
+    background-color: #ebf0f2;
+    border-radius: 10px;
+    margin: 20px 0 20px 10px;
+    padding: 5px;
+}
+
+.Ecs{
+    width: 450px;
+    margin-left: 10px;
+}
+
+.result__text1 , .result__text2 , .result__text3{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.result__text1 h3{
+    font-size: 26px;
+}
+
+.result__color h2{
+    font-size: 20px;
+}
+
+.result__color{
+    margin-top: 20px;
+    background-color: #ebf0f2;
+    border-radius: 20px;
+    padding: 20px;
+    height: 300px;
+}
+
+.result__text2 h2 , .result__text3 h2{
+    color: gray;
+}
+
+.result__text2{
+    padding: 30px 0 10px 0;
+}
+
+.result__color button{
+    margin-top: 50px ;
+    width: 100%;
+    height: 60px;
+    border-radius: 18px;
+    background-color: black;
+    color: white;
+    font-weight: 700;
+}
+
+.result__color button:hover{
+    background-color: #f0047f;
+    border: #f0047f;
+}
+
+
+
+
+
+.market{
+    margin-top: 200px;
+}
+
+.gray__market{
+    background-color: #ebf0f2;
+    border-radius: 20px;
+    width: 409px;
+    height: 391px;
+}
+
+.market video{
+    height: 415px;
+    margin-bottom: 9%;
+}
+
+.video__img{
+    display: flex;
+    justify-content: space-around;
+}
+
+.market__video{
+    width: 638px;
+    height: 300px;
+    background-color: black;
+    color: white;
+}
+
+.market h2 , .market p {
+    text-align: center;
+}
+
+.market video{
+    align-items: start;
+}
+
+.market__card{
+    width: 442px;
+    height: 300px;
+}
+
+.card__text , .market__card h2 {
+    position: absolute;
+    width: 193px;
+    margin: 11px 0 0 12px;
+}
+
+.market__card p {
+    width: 162px;
+    margin: 104px 0 0 12px;
+}
+
+.market__card img{
+  margin-top: 49px;
+}
+
+.market__foo h2, .market__foo p {
+    margin: 14px;
+}
+
+.market__flights img{
+    margin-top: 38px;
+}
+
+.market__foo img{
+    padding-right: 11px;
+}
+
+
+
+
+.bisnes{
+    margin-top: 200px;
+    background-color: black;
+    color: white;
+    height: 800px;
+    padding: 120px;
+}
+
+.bisnes__title{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.bisnes__title h4{
+    font-size: 47px;
+}
+
+.bisnes button{
+    width: 220px;
+    height: 70px;
+    border-radius: 17px;
+    font-size: 21px;
+}
+
+.bisnes__blosk{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.bisnes__1 , .bisnes__2 {
+    width: 625px;
+    height: 250px;
+    padding: 45px ;
+    background-color: #131414;
+    border-radius: 24px;
+    text-align: start;
+}
+
+.bisnes h5{
+    width: 334px;
+    font-size: 26px;
+}
+
+.bisnes p {
+    padding-top: 15px;
+    width: 334px;
+    font-size: 17px;
+}
+
+.bisnes__2 h5{
+    width: 356px;
+}
+
+.bisnes__video{
+    margin-top: 20px;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #131414;
+    border-radius: 24px;
+    padding-left: 35px ;
+}
+
+.bisnes video{
+    width: 700px;
+}
+
+
+
+
+footer{
+    margin-top: 200px;
+    height: 500px;
+    background-color: black;
+    color: white;
+    padding: 100px;
+}
+
+.flexx{
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+}
+
+.logo__footer p{
+    /* margin-left: 117px; */
+    font-size: 72px;
+}
+
+.logo__footer img{
+    margin-right: 117px;
+    width: 100px;
+    height: 100px;
+}
+
+footer h6 , .i9999 img, .vacancy p{
+    font-size: 24px;
+    padding: 15px;
+}
+
+.i9999 p{
+    font-size: 19px;
+    padding: 15px;
+}
+
+.telegram , .play{
+    padding-top: 15px;
+}
+
+.license{
+    margin-top: 50px;
+    color: gray;
+}
+
+.play{
+    gap: 20px;
+}
+
+
+
+
+
+
+
+

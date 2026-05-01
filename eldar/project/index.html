@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O BANK</title>
+    <link rel="stylesheet" href="media/reset.css">
+    <link rel="stylesheet" href="media/styles.css">
+</head>
+<body>
+    
+    <header>
+        <div class="container">
+            <div class="flex">
+                <div class="logo flex">
+                    <a href="#"><img src="/project/images/img/card/загрузка.svg" alt="O!Bank"></a>
+                    <p>Bank</p>  
+                </div>
+                <nav class="nav">
+                    <div class="nav-item">
+                        <a href="#">Частным лицам</a>
+                        <div class="dropdown">
+                            <a href="/project/html/deposit.html"><img src="/project/images/img/icons/deposits.svg" alt="deposit">Депозиты</a>
+                            <a href="#"><img src="/project/images/img/icons/cards.svg" alt="cards">Карты</a>
+                            <a  href="/project/html/credit.html"><img src="/project/images/img/icons/credits.svg" alt="credits">Кредиты</a>
+                            <a href="#"><img src="/project/images/img/icons/transfers.svg" alt="transfers">Переводы</a>
+                            <a href="#"><img src="/project/images/img/icons/autocredits.svg" alt="autocredits">Автокредиты</a>
+                        </div>
+                    </div>
+                    <div class="nav-item">
+                        <a href="#">Бизнесу</a>
+                        <div class="dropdown">
+                            <a href="#"><img src="/project/images/img/icons/business-all-services.svg" alt="business-all-services">Все услуги</a>
+                            <a href="#"><img src="/project/images/img/icons/business-pos-terminals.svg" alt="business-pos-terminals">POS-терминалы</a>
+                        </div>
+                    </div>
+                    <div class="nav-item oprime">
+                        <a href="/project/html/prime.html">O!Prime</a>
+                    </div>
+                    <div class="nav-item oprime">
+                        <a href="/project/html/market.html">O!Market</a>
+                    </div>
+                </nav>
+                <div class="language-selector">
+                    <a href="#">Русский</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h6>Успей открыть депозит</h6>
+        </div>
+    </div>
+
+    <section class="time">
+        <div class="container">
+            <div class="time__margin">
+                <p>Выбрать карту с кешбэком?</p>
+                <h1>Время пришло!</h1>
+                <div class="QR flex">
+                    <img src="/project/images/img/icons/qr-code o bank.svg" alt="QR">
+                    <p>Отсканируйте QR,
+                    чтобы скачать приложение
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <main class="card">
+        <div class="container">
+            <div class="card__credit flex ">
+                <div class="credit flex gray__credit">
+                    <div class="credit__text">
+                        <h2>Кредиты от 26,99%</h2>
+                        <p>Быстрое оформление, простое получение</p>
+                        <p style="color: gray;">ГЭПС от 30,49%</p>
+                    </div>
+                    <img src="/project/images/img/card/credits_illustration.webp" alt="credit">
+                  </div>
+                  <div class="visa__gold flex gray__credit">
+                    <div class="visa__text">
+                        <h2>Карта Visa Gold</h2>
+                        <p>Кэшбэк 2% с каждой покупки и бесплатное обналичивание</p>
+                    </div>
+                    <img src="/project/images/img/card/cards_illustration.webp" alt="cards">
+                  </div>
+            </div>
+            <div class="flex card__deposit ">
+                <div class="deposit gray__deposit">
+                    <div class="deposit__text">
+                        <h2>Депозиты до 16,5%</h2>
+                        <p>Минимальные усилия, максимальная выгода</p>
+                    </div>
+                    <img src="/project/images/img/card/deposites_illustration.webp" alt="deposit">
+                  </div>
+                  <div class="translations gray__deposit ">
+                    <div class="translations__text">
+                        <h2>Переводы без границ</h2>
+                        <p>Отправляйте деньги в любую точку мира с открытием счета и без</p>
+                    </div> 
+                    <img src="/project/images/img/card/transfers_illustration.webp" alt="transfer">
+                  </div>
+                  <div class="public__services gray__deposit">
+                    <div class="public__text">
+                        <h2>Госуслуги онлайн</h2>
+                        <p>В любое время без очередей и ожиданий</p>
+                    </div> 
+                    <img src="/project/images/img/card/gosuslugi_illustration.webp" alt="gosuslugi">
+                  </div>
+            </div>
+        </div>
+    </main>
+
+
+    <div class="credits">
+        <div class="container">   
+            <h1>Рассчитайте кредит</h1>
+           <div class="credits__flex">
+            <div class="credits__fields">
+                <div class="credits__sum">
+                    <p>Сумма кредита</p>
+                    <span class="value" id="amountValue">15000</span>
+                    <input type="range" id="amount" min="15000" max="200000" step="5000" value="15000" oninput="updateLoan()">
+                </div>
+                
+                <div class="credits__month">
+                    <p>Срок кредита</p>
+                    <span class="value" id="monthsValue">1</span>
+                    <input type="range" id="months" min="1" max="48" step="1" value="1" oninput="updateLoan()">
+                </div>
+                <p class="Ecs">
+                    Предварительный расчет по кредиту «Экспресс Онлайн».
+                    Не является публичной офертой
+                </p>
+            </div>
+    
+            <div class="result">
+                <div class="result__color">
+                    <div class="result__text1">
+                        <h2>Ежемесячный платёж</h2>
+                        <h3 id="monthlyPayment">45833 KGS</h3>
+                    </div>
+                    <div class="result__text2">
+                        <h2>Общая сумма</h2>
+                        <h3 id="totalAmount">550000 KGS</h3>
+                    </div>
+                    <div class="result__text3">
+                        <h2>Валюта</h2>
+                        <h3>Сом</h3>
+                    </div>
+                    <button>Подробнее</button>
+                </div>
+            </div>
+           </div>
+        </div>
+    </div>
+
+
+    <section class="market">
+        <div class="container__market">
+            <div class="market__two flex">
+                <div class="market__video flex gray__market">
+                    <div class="video">
+                        <h2>Больше возможностей в приложении</h2>
+                         <div class="video__img">
+                            <img src="/project/images/img/icons/qr-code o bank.svg" alt="qr">
+                            <img class="logo" src="/project/images/img/card/загрузка.svg" alt="logo">
+                         </div>
+                    </div>
+                    <video autoplay muted loop playsinline src="/project/images/img/card/super_app_video.webm"></video>
+                </div>
+                  <div class="market__card fle gray__market">
+                    <div class="card__text">
+                        <h2>Любые платежи в одно касание</h2>
+                        <p>Кэшбэк 2% с каждой покупки и бесплатное обналичивание</p>
+                    </div>
+                    <img src="/project/images/img/card/obank платежи.webp" alt="cards">
+                  </div>
+            </div>
+            <div class="market__foo flex">
+                <div class="market__delivery gray__market">
+                    <div class="delivery__text">
+                        <h2>Товары с бесплатной доставкой</h2>
+                        <p>Покупайте на O!Market все, что нужно — от продуктов до электроники</p>
+                    </div>
+                    <img src="/project/images/img/card/o bank доставка.webp" alt="deposit">
+                  </div>
+                  <div class="market__flights gray__market">
+                    <div class="flights__text">
+                        <h2>Дешевые авиабилеты в «Мой О!»</h2>
+                        <p>Летайте чаще и выгоднее с O!Travel</p>
+                    </div> 
+                    <img src="/project/images/img/card/o bank билеты.webp" alt="transfer">
+                  </div>
+                  <div class="market__sim gray__market">
+                    <div class="sim__text">
+                        <h2>Личный кабинет абонента О!</h2>
+                        <p>Выбирайте свой тариф
+                            и подключайте нужные услуги</p>
+                    </div> 
+                    <img src="/project/images/img/card/o bank кабинет.webp" alt="gosuslugi">
+                  </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="bisnes">
+        <div class="container">
+            <div class="bisnes__title">
+                <h4>
+                    Для бизнеса
+                </h4>
+                <button>Подробнее</button>
+            </div>
+            <div class="bisnes__blosk">
+                <div class="bisnes__1">
+                    <h5>
+                        Начните расширять свой
+                        бизнес прямо сейчас
+                    </h5>
+                    <p>
+                        Бизнес-кредиты на выгодных условиях
+                        и с быстрым рассмотрением
+                    </p>
+                </div>
+                <div class="bisnes__2">
+                    <h5>
+                        Больше способов оплаты -
+                        больше клиентов
+                    </h5>
+                    <p>
+                        Простое подключение безналичных платежей
+                        для вашего бизнеса
+                    </p>
+                </div>
+            </div>
+            <div class="bisnes__video">
+                <div class="b_video_text">
+                    <h5>
+                        Максимум возможностей
+                        с бизнес-картами
+                    </h5>
+                    <p>
+                        Управляйте расходами
+                        и контролируйте свой бюджет
+                    </p>
+                </div>
+                <video autoplay muted loop playsinline src="/project/images/img/card/render_cards_business.webm"></video>
+            </div> 
+        </div>
+    </section>
+
+    <!-- <div class="currency">
+        <div class="currency__flex">
+            <div class="exchange_rate">
+
+
+            </div>
+            <div class="map">
+                
+            </div>
+        </div>
+    </div> -->
+
+    <footer>
+        <div class="container__footer">
+            <div class="flexx">
+                <div class="logo">
+                    <div class="logo__footer flexx">
+                        <a href="#"><img src="/project/images/img/card/загрузка.svg" alt="O!Bank"></a>
+                        <p>Bank</p> 
+                    </div>
+                    <div class="play flexx">
+                        <img src="/project/images/img/icons/g-play-ky.svg" alt="">
+                        <img src="/project/images/img/icons/appstore-ky.svg" alt="">
+                    </div>
+                    <div class="telegram flexx">
+                       <a href="https://www.facebook.com/ODengikgz"><img src="/project/images/img/icons/facebook.svg" alt="facebook"></a>
+                       <a href="https://t.me/obank_kg"><img src="/project/images/img/icons/telegram.svg" alt="telegram"></a>
+                       <a href="https://www.youtube.com/@obankkg"><img src="/project/images/img/icons/youtube.svg" alt="youtube"></a>
+                       <a href="https://x.com/obankkg"><img src="/project/images/img/icons/twitter_x.svg" alt="twitter_x"></a>
+                       <a href="https://www.instagram.com/obank.kg/"><img src="/project/images/img/icons/instagram.svg" alt="instagram"></a>
+                    </div>
+
+    
+                </div>
+                <div class="i9999 ">
+                    <div class="i999 flexx">
+                        <img src="/project/images/img/icons/phone.svg" alt="">
+                        <h6>9999</h6>
+                    </div>
+                    <p>Руководство</p>
+                    <p>Финансовая отчетность</p>
+                    <p>Реквизиты</p>
+                </div>
+                <div class="vacancy">
+                    <h6>Вакансии</h6>
+                    <p>Отделения и банкоматы</p>
+                    <p>Документы</p>
+                    <p>Контакты</p>
+                </div>
+            </div>
+            <p class="license">Лицензия НБКР №044 от 17.09.2024</p>
+
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

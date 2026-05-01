@@ -1,0 +1,142 @@
+.o_market_img{
+    margin-top: 50px;
+}
+
+.cards__flex , .cards__item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cards__item{
+    margin-top: 100px;
+    width: 400px;
+    height: 150px;
+    background-color: #f0047f;
+    justify-content: space-around;
+    border-radius: 24px;
+}
+
+.cards__item:nth-child(2){
+    background-color: aqua;
+}
+
+.cards__item:nth-child(3){
+    background-color: blueviolet;
+}
+
+
+
+.carousel-container {
+    position: relative;
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    margin-top: 100px;
+  }
+  
+  h1{
+    font-size: 45px;
+    color: black;
+  }
+  .carousel {
+    display: flex;
+    transition: transform 0.5s ease;
+  }
+  .carousel-item {
+    min-width: 25%;
+    box-sizing: border-box;
+    padding: 10px;
+  
+  }
+  .carousel-item img {
+    width: 100%;
+    border-radius: 20px 20px 0 0;
+  }
+
+  .carousel__text{
+    border: 1px solid #ebf0f2;
+    border-radius: 0 0 20px 20px;
+  }
+  .product-title {
+    margin: 20px;
+    font-size: 16px;
+    color: gray;
+  }
+  .product-price {
+    margin: 20px;
+    font-size: 24px;
+    color: black;
+    font-weight: 700;
+  }
+  .carousel-button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    border: none;
+    background-color: #ebf0f2;
+    font-size: 23px;
+    font-weight: 800;
+  }
+  .carousel-button:hover{
+    border: black 2px solid;
+  }
+  
+  .carousel__flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+  }
+
+
+h3{
+  font-size: 44px;
+  margin: 100px 0 100px 0;
+}
+.market__save img{
+  width: 200px;
+  height: 400px;
+}
+
+.save__flex{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.save__1 , .save__2, .save__3{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+}
+
+h4{
+  font-size: 50px;
+  color: gray;
+}
+
+.save__text{
+  border: 1px solid gray;
+  border-radius: 20px 0 0 20px;
+  padding: 20px;
+}
+
+.save__3{
+  width: 350px;
+}
+
+.save__2{
+  width: 350px;
+}
+
+.save__1{
+  width: 400px;
+}
+
+.margin__save{
+  margin-top: 70px;
+}
+
+
